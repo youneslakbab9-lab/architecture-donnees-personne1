@@ -1,0 +1,8 @@
+Résumé Bronze -> Silver
+========================
+Articles bruts lus        : 40
+Articles valides Silver   : 40
+Articles rejetés          : 0
+Fichier Silver CSV        : C:\Users\taha\architecture-donnees-personne1\data_lake\silver\articles_clean.csv
+Fichier Silver JSON       : C:\Users\taha\architecture-donnees-personne1\data_lake\silver\articles_clean.json
+Fichier articles rejetés  : C:\Users\taha\architecture-donnees-personne1\data_lake\silver\rejected_articles.csv

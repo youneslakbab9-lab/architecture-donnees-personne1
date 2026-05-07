@@ -1,0 +1,6 @@
+﻿test,dimension,nombre_erreurs,description,nombre_articles_bruts,taux_erreur_%
+article_sans_titre,complétude,0,Articles dont le titre est vide ou manquant.,40,0.0
+date_manquante_ou_invalide,validité,0,Articles sans date ou avec une date impossible à convertir.,40,0.0
+contenu_trop_court,complétude,0,Articles avec un contenu inférieur à 50 caractères.,40,0.0
+url_dupliquee,cohérence,0,Articles ayant une URL déjà présente dans le fichier brut.,40,0.0
+source_manquante,complétude,0,Articles dont la source est vide ou manquante.,40,0.0
