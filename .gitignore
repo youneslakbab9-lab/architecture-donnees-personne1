@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+data_lake/bronze/events_without_kafka_*.jsonl
+data_lake/bronze/articles_batch_*.jsonl
+
+.env
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "id": "8f12ab34cd56ef90",
+  "title": "Exemple de titre d'article",
+  "author": "Nom de l'auteur ou unknown",
+  "published_at": "2026-05-06T10:30:00Z",
+  "category": "Politique",
+  "content": "Contenu complet de l'article collecte depuis la page web. Le texte est nettoye et sans balises HTML.",
+  "source": "Hespress",
+  "url": "https://www.hespress.com/exemple-article.html",
+  "image_url": "https://www.hespress.com/example-image.jpg",
+  "language": "ar",
+  "scraped_at": "2026-05-06T11:00:00+00:00"
+}
