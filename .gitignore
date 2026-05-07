@@ -7,3 +7,5 @@ data_lake/bronze/articles_batch_*.jsonl
 
 .env
 .DS_Store
+venv/
+logs/

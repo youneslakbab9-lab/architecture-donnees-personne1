@@ -1,0 +1,18 @@
+Rapport de qualité des données
+==============================
+
+Nombre total d'articles bruts   : 40
+Nombre d'articles valides Silver: 40
+Nombre d'articles rejetés       : 0
+
+Tests effectués :
+- article_sans_titre | dimension: complétude | erreurs: 0 | taux: 0.0%
+- date_manquante_ou_invalide | dimension: validité | erreurs: 0 | taux: 0.0%
+- contenu_trop_court | dimension: complétude | erreurs: 0 | taux: 0.0%
+- url_dupliquee | dimension: cohérence | erreurs: 0 | taux: 0.0%
+- source_manquante | dimension: complétude | erreurs: 0 | taux: 0.0%
+
+Interprétation :
+- Complétude : vérifie si les champs importants sont présents.
+- Cohérence : vérifie les contradictions ou doublons, par exemple une URL répétée.
+- Validité : vérifie si les valeurs respectent un format utilisable, par exemple la date.
